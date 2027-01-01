@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="92" viewBox="0 0 300 92" role="img">
+<title>Email</title>
+<style>
+text{font-family:Consolas,"Liberation Mono",monospace}
+.sans{font-family:"Segoe UI",Arial,sans-serif}
+@media (prefers-reduced-motion:no-preference){
+  .pop,.drop,.flip,.draw,.pulse,.noise,.scan{transform-box:fill-box;transform-origin:center;animation:pop 12s ease-in-out infinite;animation-delay:var(--d,0s);animation-fill-mode:backwards}
+  .scan{animation-name:scan}
+  @keyframes scan{0%,99%,100%{opacity:.44}5%,94%{opacity:1}}
+  .drop{animation-name:drop}
+  .flip{animation-name:flip}
+  .draw{animation-name:draw;transform-origin:top}
+  .pulse{animation-name:pulse}
+  .noise{animation-name:noise}
+  @keyframes pop{0%,98%,100%{opacity:0;transform:scale(.35)}4%,94%{opacity:1;transform:scale(1)}}
+  @keyframes flip{0%,98%,100%{opacity:.1;transform:scaleX(0)}5%,94%{opacity:1;transform:scaleX(1)}}
+  @keyframes drop{0%,98%,100%{opacity:0;transform:translateY(-24px)}4%,94%{opacity:1;transform:none}}
+  @keyframes draw{0%,99%,100%{transform:scaleY(0)}11%,92%{transform:scaleY(1)}}
+  @keyframes pulse{0%,98%,100%{opacity:.12}5%,92%{opacity:1}16%{filter:brightness(1.55)}22%{filter:none}}
+  @keyframes noise{0%,99%,100%{opacity:.72}5%,95%{opacity:0}}
+}</style>
+<rect x="1" y="1" width="298" height="90" rx="22" fill="#160c0f" stroke="#392126" stroke-width="2"/>
+<g class="flip" style="--d:450ms"><g color="#ff6468" fill="currentColor" transform="translate(38 28) scale(1.125)"><path d="M2 6H30V26H2ZM2 7L16 18L30 7" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g></g><text x="95" y="56" font-size="29" fill="#fff2ec" font-weight="600" text-anchor="start" class="sans">Email</text>
+</svg>
