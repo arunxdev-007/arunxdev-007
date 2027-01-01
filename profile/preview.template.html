@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arun Kumar · GitHub README preview</title>
+<style>
+*{box-sizing:border-box}
+body{--bg:#0d1117;--text:#f0f6fc;--line:#3d444d;--link:#79c0ff;background:var(--bg);color:var(--text);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:0 auto 36px;max-width:910px;padding:0 16px}
+body.light{--bg:#fff;--text:#1f2328;--line:#d1d9e0;--link:#0969da}
+header{display:flex;align-items:center;gap:6px;padding:18px 0;font-size:14px}
+header span{margin-right:auto}
+button{font:inherit;background:var(--bg);border:1px solid var(--line);color:inherit;padding:6px 13px;border-radius:7px;cursor:pointer}
+button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+main{border:1px solid var(--line);border-radius:8px;padding:30px}
+p,details{margin:0 0 16px}
+p:last-child{margin-bottom:0}
+img{max-width:100%;vertical-align:middle}
+summary{cursor:pointer;font-size:14px}
+details[open] summary{margin-bottom:12px}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+@media(max-width:640px){body{padding:0 8px}main{padding:12px}header span{font-size:12px}button{padding:5px 10px}p{margin-bottom:10px}}
+</style>
+<body>
+<header><span>arunxdev-007 / README.md</span><button aria-pressed="true">Dark</button><button aria-pressed="false">Light</button></header>
+<main>
+<!-- README -->
+</main>
+<script>
+const buttons=document.querySelectorAll('button')
+function select(light){
+  document.body.classList.toggle('light',light)
+  document.querySelectorAll('source').forEach(s=>s.media=light?'not all':'all')
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',Boolean(i)===light))
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(Boolean(i)))
+select(location.hash==='#light')
+</script>
+</body>
+</html>

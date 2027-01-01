@@ -1,0 +1,156 @@
+{
+  "user": "arunxdev-007",
+  "from": "2025-12-28",
+  "through": "2027-01-01",
+  "total": 29,
+  "activity": {
+    "2026-06-24": [
+      1,
+      1
+    ],
+    "2026-06-29": [
+      4,
+      2
+    ],
+    "2026-11-25": [
+      3,
+      2
+    ],
+    "2026-12-25": [
+      3,
+      2
+    ],
+    "2026-12-26": [
+      1,
+      1
+    ],
+    "2026-12-27": [
+      9,
+      4
+    ],
+    "2026-12-28": [
+      3,
+      2
+    ],
+    "2027-01-01": [
+      5,
+      3
+    ]
+  },
+  "repos": 8,
+  "stars": 0,
+  "followers": 1,
+  "commits": 17,
+  "prs": 0,
+  "issues": 0,
+  "languages": {
+    "AppleMusicDiscord": {
+      "C#": 39988,
+      "Batchfile": 843
+    },
+    "arun": {
+      "HTML": 21193,
+      "CSS": 19666,
+      "JavaScript": 13268
+    },
+    "arunxdev-007": {},
+    "DualSync": {
+      "C#": 504464,
+      "PowerShell": 10001,
+      "C": 7456,
+      "Swift": 6179,
+      "Python": 2794,
+      "Inno Setup": 2613,
+      "Shell": 361
+    },
+    "fampocket-2": {},
+    "FamPocket-App": {
+      "JavaScript": 889291,
+      "CSS": 17168,
+      "HTML": 8522,
+      "PLpgSQL": 6211,
+      "Java": 5507,
+      "PowerShell": 2589,
+      "TypeScript": 345
+    },
+    "fampocket-production": {
+      "JavaScript": 590486,
+      "CSS": 13332,
+      "HTML": 1675,
+      "TypeScript": 97
+    }
+  },
+  "projects": [
+    [
+      "BitChord",
+      "BitChord - A modern YouTube",
+      "music client with clean…",
+      "GitHub"
+    ],
+    [
+      "FamPocket-App",
+      "A shared family expense",
+      "tracker for Android and the…",
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    [
+      "AppleMusicDiscord",
+      "Show what you’re playing in",
+      "Apple Music on Discord with…",
+      "C#",
+      "Batchfile"
+    ],
+    [
+      "DualSync",
+      "Route system audio to",
+      "multiple outputs on Windows,…",
+      "C#",
+      "PowerShell",
+      "C"
+    ],
+    [
+      "fampocket-production",
+      "FamPocket - Family expense",
+      "and balance management app",
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    [
+      "fampocket-2",
+      "FamPocket - Family expense",
+      "and balance management app",
+      "GitHub"
+    ],
+    [
+      "arun",
+      "Aspiring Computer Science",
+      "student with a passion for…",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ]
+  ],
+  "log": [
+    [
+      "b7d17c4",
+      "Update profile README with animated cards",
+      "01 Jan 2027",
+      "arunxdev-007"
+    ],
+    [
+      "b3592a5",
+      "Ship Apple Music for Discord 3.2.0 for Windows with ver",
+      "01 Jan 2027",
+      "AppleMusicDiscord"
+    ],
+    [
+      "877b7a8",
+      "Prepare Windows v3.2.0-beta.4 with taskbar restore and ",
+      "01 Jan 2027",
+      "AppleMusicDiscord"
+    ]
+  ]
+}

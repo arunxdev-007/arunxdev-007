@@ -1,0 +1,21 @@
+name: Refresh profile
+on: { schedule: [{ cron: '17 2 * * *' }], workflow_dispatch: {} }
+permissions: { contents: write }
+concurrency: { group: profile-refresh, cancel-in-progress: false }
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh public profile
+        env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+        shell: bash
+        run: |
+          git clone --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY.git" profile-repo
+          cd profile-repo
+          node profile/refresh.mjs
+          git add README.md profile/cards profile/github.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh profile cards"
+          auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c http.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:"refs/heads/$GITHUB_REF_NAME"
