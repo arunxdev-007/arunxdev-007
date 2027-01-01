@@ -2,7 +2,7 @@
   "user": "arunxdev-007",
   "from": "2025-12-28",
   "through": "2027-01-01",
-  "total": 29,
+  "total": 30,
   "activity": {
     "2026-06-24": [
       1,
@@ -33,7 +33,7 @@
       2
     ],
     "2027-01-01": [
-      5,
+      6,
       3
     ]
   },
@@ -53,7 +53,10 @@
       "CSS": 19666,
       "JavaScript": 13268
     },
-    "arunxdev-007": {},
+    "arunxdev-007": {
+      "JavaScript": 23872,
+      "HTML": 1915
+    },
     "DualSync": {
       "C#": 504464,
       "PowerShell": 10001,

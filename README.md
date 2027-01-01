@@ -6,9 +6,9 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img width="100%" src="./profile/cards/stack-light.svg" alt="C#, JavaScript, React, Capacitor, Express, PostgreSQL, HTML, CSS"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" src="./profile/cards/stats-light.svg" alt="1 Jan 2027. 29 Contribs, 17 Commits, 8 Repos, 1 Follower. 0 PRs  ·  0 issues  ·  0 stars."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" src="./profile/cards/languages-light.svg" alt="Language share by bytes in public non-forks. JavaScript 69%, C# 25%, CSS 2%, HTML 2%, Other 2%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img width="49%" src="./profile/cards/stats-light.svg" alt="1 Jan 2027. 30 Contribs, 17 Commits, 8 Repos, 1 Follower. 0 PRs  ·  0 issues  ·  0 stars."></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img width="49%" src="./profile/cards/languages-light.svg" alt="Language share by bytes in public non-forks. JavaScript 69%, C# 25%, CSS 2%, HTML 2%, Other 2%"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/calendar-dark.svg"><img width="100%" src="./profile/cards/calendar-light.svg" alt="28 Dec 2025 – 1 Jan 2027. 29 contributions on 8 days. Current streak 1 day. Longest 4 days, 25 Dec – 28 Dec 2026."></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/calendar-dark.svg"><img width="100%" src="./profile/cards/calendar-light.svg" alt="28 Dec 2025 – 1 Jan 2027. 30 contributions on 8 days. Current streak 1 day. Longest 4 days, 25 Dec – 28 Dec 2026."></picture></p>
 
 <details>
 <summary>Text version and data sources</summary>
@@ -23,7 +23,7 @@
 <li><a href="https://github.com/arunxdev-007/arun">arun</a> - Aspiring Computer Science student with a passion for…</li>}
 </ul>
 <p><strong>Stack</strong> · C#, JavaScript, React, Capacitor, Express, PostgreSQL, HTML, CSS</p>
-<p>28 Dec 2025 – 1 Jan 2027. 29 contributions on 8 days. Current streak 1 day. Longest 4 days, 25 Dec – 28 Dec 2026. 17 indexed commits, 0 pull requests, 0 issues, 8 public repos, 0 stars and 1 follower.</p>
+<p>28 Dec 2025 – 1 Jan 2027. 30 contributions on 8 days. Current streak 1 day. Longest 4 days, 25 Dec – 28 Dec 2026. 17 indexed commits, 0 pull requests, 0 issues, 8 public repos, 0 stars and 1 follower.</p>
 <p>Language share by bytes in public non-forks. JavaScript 69%, C# 25%, CSS 2%, HTML 2%, Other 2%</p>
 <p>Snapshot from <a href="https://github.com/arunxdev-007">GitHub</a> on 1 Jan 2027. Contributions and streaks use the <a href="https://github.com/users/arunxdev-007/contributions?to=2027-01-01">public calendar</a>. Outlined squares mark the longest streak. The current streak ends on the snapshot date.</p>
 <p>Bar heights use a logarithmic scale. GitHub search counts publicly indexed commits, pull requests and issues I authored. The repository count includes forks. Stars and language shares exclude forks. Each language square represents one percentage point, rounded across all languages.</p>
